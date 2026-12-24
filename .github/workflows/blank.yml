@@ -1,0 +1,8 @@
+name: badulla
+on: workflow_dispatch
+jobs:
+  bye:
+   runs-on: ubuntu-latest
+   steps:
+     - name: bad1
+       run: echo "lets fuxk together"
