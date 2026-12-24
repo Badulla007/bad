@@ -5,4 +5,15 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: bad1
-       run: echo "lets fuxk together"
+       run: echo "hello nedstark"
+  houseofdragons:
+   runs-on: ubuntu-latest
+   steps:
+     - name: bad2
+       run: echo "hello lanistars"
+  gameofthrones:
+   runs-on: ubuntu-latest
+   steps:
+     - name: bad3
+       run: echo "all hai mother of dragons"
+       
