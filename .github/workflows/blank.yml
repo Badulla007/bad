@@ -8,11 +8,13 @@ jobs:
        run: echo "hello nedstark"
   houseofdragons:
    runs-on: ubuntu-latest
+   needs: bye
    steps:
      - name: bad2
        run: echo "hello lanistars"
   gameofthrones:
    runs-on: ubuntu-latest
+   needs: houseofdragons
    steps:
      - name: bad3
        run: echo "all hai mother of dragons"
